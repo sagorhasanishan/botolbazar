@@ -91,9 +91,26 @@ header h1 {
   font-size: 24px;
 }
 
-header a {
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.nav a {
+  padding: 8px 14px;
+  background: #ffffff24;
   color: var(--white);
+  font-size: 14px;
   font-weight: bold;
+  border-radius: 7px;
+  transition: background 0.2s ease;
+}
+
+.nav a:hover {
+  background: #ffffff45;
+  text-decoration: none;
 }
 
 /* ---------- Hero ---------- */
@@ -222,6 +239,15 @@ footer {
 
 /* ---------- Responsive ---------- */
 @media (max-width: 600px) {
+  header {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .nav {
+    justify-content: center;
+  }
+
   .owner-card {
     text-align: center;
   }
